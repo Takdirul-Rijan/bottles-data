@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "price": 20,
+    "lifespan": "6 months",
+    "image": "https://example.com/aquafina.jpg",
+    "hotColdSupport": false
+  },
+  {
+    "id": 2,
+    "brand": "Kinley",
+    "capacity": "1L",
+    "material": "Plastic",
+    "price": 30,
+    "lifespan": "8 months",
+    "image": "https://example.com/kinley.jpg",
+    "hotColdSupport": false
+  },
+  {
+    "id": 3,
+    "brand": "Bisleri",
+    "capacity": "2L",
+    "material": "Plastic",
+    "price": 50,
+    "lifespan": "1 year",
+    "image": "https://example.com/bisleri.jpg",
+    "hotColdSupport": false
+  },
+  {
+    "id": 4,
+    "brand": "Milton",
+    "capacity": "750ml",
+    "material": "Steel",
+    "price": 300,
+    "lifespan": "5 years",
+    "image": "https://example.com/milton.jpg",
+    "hotColdSupport": true
+  },
+  {
+    "id": 5,
+    "brand": "Tupperware",
+    "capacity": "1.5L",
+    "material": "Glass",
+    "price": 450,
+    "lifespan": "3 years",
+    "image": "https://example.com/tupperware.jpg",
+    "hotColdSupport": true
+  }
+]
